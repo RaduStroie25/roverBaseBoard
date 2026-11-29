@@ -4595,6 +4595,20 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "MCU-Adapter"
+		(exclude_from_sim no)
+		(at 357.378 72.136 0)
+		(effects
+			(font
+				(face "KiCad Font")
+				(size 6.35 6.35)
+				(thickness 1.27)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "14056a7b-4eee-4e4d-b76e-990606a38d9e")
+	)
 	(text "3.2A max!! (INA219)"
 		(exclude_from_sim no)
 		(at 183.388 103.632 0)
@@ -4884,16 +4898,6 @@
 			(type default)
 		)
 		(uuid "31b88218-110e-48ce-80da-7c4a09d977c6")
-	)
-	(wire
-		(pts
-			(xy 363.22 171.45) (xy 363.22 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3245381b-79b1-4806-a5b8-23c879d1c124")
 	)
 	(wire
 		(pts
@@ -5995,6 +5999,36 @@
 		)
 		(uuid "ffd80544-0d27-4b37-b818-54c820fece61")
 	)
+	(label "mcu_D2_B2"
+		(at 306.07 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "055947fd-69e5-4f3e-af79-7b82ace2da31")
+	)
+	(label "mcu_D2_A2"
+		(at 306.07 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06c2986e-2f41-4d0c-ac16-b5fdcad9c996")
+	)
+	(label "mcu_D1_A1"
+		(at 358.14 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06ed2ee1-eb8d-4253-bd6a-ce1f761003a0")
+	)
 	(label "MCU_VCC"
 		(at 29.21 151.13 270)
 		(effects
@@ -6006,6 +6040,38 @@
 			(justify right bottom)
 		)
 		(uuid "0a93e64a-d9c2-4ff2-8ecd-8768c17fbdee")
+	)
+	(label "mcu_D1_B2"
+		(at 365.76 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10c73cf4-6374-4e05-b5cb-43a45cb297fd")
+	)
+	(label "mcu_out"
+		(at 281.94 52.07 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1272c394-6284-4a6d-863e-4f787ea9a1c9")
+	)
+	(label "mcu_in"
+		(at 381 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c917da5-9c96-40cd-a9c1-eb2db779d853")
 	)
 	(label "INA219_SDA"
 		(at 170.18 111.76 0)
@@ -6020,7 +6086,7 @@
 		(uuid "1e252085-79df-431b-b1e6-7e25fd041a21")
 	)
 	(label "mcu_speed_a2"
-		(at 335.28 171.45 270)
+		(at 353.06 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6032,7 +6098,7 @@
 		(uuid "24494c69-77cd-43c2-b715-3a0cea8ffa91")
 	)
 	(label "mcu_speed_b2"
-		(at 337.82 171.45 270)
+		(at 355.6 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6056,7 +6122,7 @@
 		(uuid "2a1634cc-9224-4fa8-9069-c93d9550c997")
 	)
 	(label "mcu_speed_a1"
-		(at 335.28 158.75 90)
+		(at 353.06 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6107,13 +6173,24 @@
 		)
 		(uuid "3c93d8fd-ba30-496f-92b3-ad1dc431c11d")
 	)
-	(label "mcu_speed_b2"
-		(at 306.07 92.71 0)
+	(label "mcu_in"
+		(at 279.4 52.07 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ce0bd54-f18d-4626-8cd5-f11caa6faaa8")
+	)
+	(label "mcu_speed_b2"
+		(at 306.07 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -6143,6 +6220,26 @@
 		)
 		(uuid "4536c406-df21-4b02-8fa3-e51bb7474db2")
 	)
+	(label "mcu_D2_B1"
+		(at 363.22 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "492be795-9de5-412e-87d7-902bd5b43dc2")
+	)
+	(label "mcu_D1_A2"
+		(at 306.07 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52456f36-ca9d-458b-b6aa-28afbeabe155")
+	)
 	(label "VCC"
 		(at 106.68 200.66 0)
 		(effects
@@ -6152,18 +6249,6 @@
 			(justify left bottom)
 		)
 		(uuid "56d431eb-3719-49c6-9211-e78b82a1b4ec")
-	)
-	(label "MCU_VCC"
-		(at 363.22 175.26 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "59555822-d241-41d5-99de-8631d5b2d292")
 	)
 	(label "STANDBY"
 		(at 71.12 226.06 180)
@@ -6186,7 +6271,7 @@
 		(uuid "60b88042-93cc-4fa4-a00d-bea389253819")
 	)
 	(label "MCU_Powerlatch"
-		(at 363.22 158.75 90)
+		(at 381 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6196,6 +6281,16 @@
 			(justify left bottom)
 		)
 		(uuid "7440d572-b756-4e99-b3e7-d991eba72810")
+	)
+	(label "mcu_D1_A1"
+		(at 306.07 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77ab35cf-c1ba-4428-b95f-5771004a817d")
 	)
 	(label "INA219_SDA"
 		(at 26.67 138.43 90)
@@ -6208,6 +6303,26 @@
 			(justify left bottom)
 		)
 		(uuid "80ced446-79cd-404d-b779-c9454983642b")
+	)
+	(label "mcu_out"
+		(at 368.3 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81eeb1ca-c09a-427e-bad4-c77cb9539dc0")
+	)
+	(label "mcu_D2_A1"
+		(at 358.14 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8399ccaf-08e6-4e74-87a2-ba0dc3751c8d")
 	)
 	(label "VM"
 		(at 111.76 146.05 0)
@@ -6232,7 +6347,7 @@
 		(uuid "938ef67a-1318-4668-8c15-2a32e12d57d4")
 	)
 	(label "mcu_ina219_SDA"
-		(at 360.68 158.75 90)
+		(at 378.46 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6242,6 +6357,16 @@
 			(justify left bottom)
 		)
 		(uuid "94b53c9a-8a83-4a38-b567-b20f0ca5293b")
+	)
+	(label "mcu_D2_A2"
+		(at 360.68 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a2108f6a-0aaf-40e9-acff-66b56cacf933")
 	)
 	(label "INA219_VCC"
 		(at 57.15 198.12 0)
@@ -6256,7 +6381,7 @@
 		(uuid "a53c6885-3f0c-482d-9e84-d61642093c97")
 	)
 	(label "mcu_speed_b1"
-		(at 337.82 158.75 90)
+		(at 355.6 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6284,39 +6409,86 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "aea6ad7b-57bf-45d2-8004-8f37bffacf60")
+	)
+	(label "mcu_D1_A2"
+		(at 360.68 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b45801e1-75f3-4434-bcf0-03f708c624e7")
 	)
 	(label "mcu_speed_a2"
 		(at 306.07 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "be2b5aa9-539d-4e82-bb1a-62d8432b6cfe")
+	)
+	(label "mcu_D1_B1"
+		(at 306.07 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c106737c-cb2c-4393-aaaa-e1f9bdb2e3d7")
+	)
+	(label "mcu_D2_B2"
+		(at 365.76 119.38 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c1c5c193-260d-4f8d-8f18-96ec4af59d24")
 	)
 	(label "mcu_speed_b1"
 		(at 306.07 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "c8a269a3-7d25-47c4-9de9-b2298f8be95e")
 	)
+	(label "mcu_D1_B2"
+		(at 306.07 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc693c4e-b64b-45d9-96d1-0a6fcd184a2a")
+	)
+	(label "mcu_D2_A1"
+		(at 306.07 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccdb1f1e-8748-4c82-8d1a-68b4d15b5155")
+	)
 	(label "MCU_GND"
-		(at 365.76 171.45 270)
+		(at 383.54 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6337,8 +6509,18 @@
 		)
 		(uuid "d4d68111-6987-4f7e-8e3f-61a08398e5e6")
 	)
+	(label "mcu_D1_B1"
+		(at 363.22 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6039397-6afa-4674-8291-80e25495f67f")
+	)
 	(label "mcu_STANDBY"
-		(at 350.52 158.75 90)
+		(at 368.3 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6388,15 +6570,14 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "eb0c6a55-ad62-430b-9c58-4315519396ce")
 	)
 	(label "mcu_ina219_SCL"
-		(at 360.68 171.45 270)
+		(at 378.46 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6412,27 +6593,24 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "efe97133-ba1f-414c-869b-5bc98dc93964")
 	)
-	(label "MCU_VCC"
-		(at 279.4 52.07 90)
+	(label "mcu_D2_B1"
+		(at 306.07 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "f24f597d-eb6e-4ee1-bca6-9813e5150b9d")
+		(uuid "f83e2737-1fdb-4514-a259-c38072d62c98")
 	)
 	(label "MCU_GND"
-		(at 365.76 158.75 90)
+		(at 383.54 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7532,7 +7710,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
 			(at 29.21 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -9861,7 +10039,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
-		(at 363.22 166.37 90)
+		(at 381 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9872,7 +10050,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5a69c1b-fa44-443f-86a5-c8fe5c8d2aba")
 		(property "Reference" "J6"
-			(at 368.3 163.8299 90)
+			(at 386.08 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9883,7 +10061,7 @@
 			)
 		)
 		(property "Value" "MCU_Receiving"
-			(at 368.3 166.3699 90)
+			(at 386.08 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9893,8 +10071,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 363.22 166.37 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
+			(at 381 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9905,7 +10083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 363.22 166.37 0)
+			(at 381 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9916,7 +10094,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 363.22 166.37 0)
+			(at 381 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10881,7 +11059,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x07_Odd_Even")
-		(at 342.9 166.37 90)
+		(at 360.68 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10892,7 +11070,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5da254d-3b7e-4d14-aa8a-16994610ba0e")
 		(property "Reference" "J5"
-			(at 332.74 163.8299 90)
+			(at 350.52 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10903,7 +11081,7 @@
 			)
 		)
 		(property "Value" "MCU_Transmitting"
-			(at 332.74 166.3699 90)
+			(at 350.52 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10914,7 +11092,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical"
-			(at 342.9 166.37 0)
+			(at 360.68 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10925,7 +11103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 166.37 0)
+			(at 360.68 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10936,7 +11114,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 342.9 166.37 0)
+			(at 360.68 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
